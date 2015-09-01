@@ -1,1 +1,1 @@
-![kayttotapaukset](https://drive.google.com/open?id=0B2T2BYAFbdu2cUZJSjEtTUZKdFU)
+![kayttotapaukset](https://drive.google.com/file/d/0B2T2BYAFbdu2cUZJSjEtTUZKdFU/view?usp=sharing)
